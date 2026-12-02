@@ -1,10 +1,16 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/dataobservatory-eu/dataobservatory-eu.r-universe.dev
 	branch = HEAD
+[submodule "betwixt"]
+	path = betwixt
+	url = https://github.com/dataobservatory-eu/betwixt
 [submodule "fscontext"]
 	path = fscontext
 	url = https://github.com/dataobservatory-eu/fscontext
+[submodule "ntriples"]
+	path = ntriples
+	url = https://github.com/dataobservatory-eu/ntriples
 [submodule "retroharmonize"]
 	path = retroharmonize
 	url = https://github.com/dataobservatory-eu/retroharmonize
