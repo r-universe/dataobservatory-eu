@@ -14,3 +14,6 @@
 [submodule "retroharmonize"]
 	path = retroharmonize
 	url = https://github.com/dataobservatory-eu/retroharmonize
+[submodule "warc"]
+	path = warc
+	url = https://github.com/dataobservatory-eu/warc
